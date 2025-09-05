@@ -1,0 +1,24 @@
+!SESSION 2025-09-05 11:18:51.431 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2025-09-05 11:19:59.054
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2025-09-05 11:19:59.064
+!MESSAGE Log4j2 initialized with config file C:\Users\LPTTDIV007\Desktop\Rajalingam\f407_workspace\f407_adc\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2025-09-05 11:20:07.462
+!MESSAGE Started RMI Server, listening on port 41338
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-09-05 11:21:59.897
+!MESSAGE Indexed 'adc_001' (19 sources, 81 headers) in 4.8 sec: 4,431 declarations; 17,856 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.009%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-09-05 11:38:17.406
+!MESSAGE Indexed 'adc_001' (23 sources, 85 headers) in 2.86 sec: 5,498 declarations; 28,025 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.006%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-09-05 11:39:30.971
+!MESSAGE Indexed 'adc_001' (23 sources, 85 headers) in 1.87 sec: 5,498 declarations; 28,025 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.006%)

@@ -1,0 +1,6 @@
+../Core/Src/main2.c:22:5:__io_putchar	1
+../Core/Src/main2.c:34:5:main	1
+../Core/Src/main2.c:64:6:MX_ADC1_Init	1
+../Core/Src/main2.c:88:6:MX_USART2_UART_Init	1
+../Core/Src/main2.c:104:6:MX_GPIO_Init	1
+../Core/Src/main2.c:110:6:SystemClock_Config	1
